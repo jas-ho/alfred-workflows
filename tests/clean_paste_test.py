@@ -39,8 +39,7 @@ def test_claude_bullet_and_box_table():
           So you can point everyone to that single list as the source of all the plants chosen in 2024.
         """,
         """
-        Yes - all the notes are part of one list. They all have the title "Follow-up on the spring garden plan" (added to the original
-        email).
+        Yes - all the notes are part of one list. They all have the title "Follow-up on the spring garden plan" (added to the original email).
 
         The list you linked contains all the planting notes:
         ┌──────────────┬───────┬────────────────────┐
@@ -163,8 +162,7 @@ def test_numbered_list_indented_continuation_joins():
   2. Second point is short.
 """,
         """\
-1. First point starts here
-and continues on the next line with deeper-indented wrap.
+1. First point starts here and continues on the next line with deeper-indented wrap.
 2. Second point is short.""",
     )
     # 4-space list with 7/9-space continuations (Typora-style reformat)
@@ -176,8 +174,7 @@ and continues on the next line with deeper-indented wrap.
          deeper continuation.
     2. Second item.""",
         """\
-1. First item starts here
-continuation line deeper continuation.
+1. First item starts here continuation line deeper continuation.
 2. Second item.""",
     )
 
